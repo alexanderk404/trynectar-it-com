@@ -1,0 +1,27 @@
+# Trynectar AI — trynectar.it.com
+
+> Independent editorial review and discovery site for AI companion platforms. Focus: persistent-memory chat, NSFW image generation, and direct comparison of AI girlfriend apps for verified 18+ users.
+
+## About
+
+Trynectar AI (trynectar.it.com) is an editorial site covering the nectar ai / AI companion category. Unaffiliated with the unrelated trynectar.ai domain. Every recommended platform is tested directly across at least thirty days of hands-on use. Outbound links route through /go/ and may be affiliate links — see /disclaimer.html.
+
+## Pages
+
+- /                         — Home: brand overview, six-character carousel, Hadley Vance spotlight, three core features (memory, character, privacy), 8 FAQ entries
+- /chat/                    — Try nectar ai chat: reply cadence, voice messages, cross-device thread sync, 8 FAQ entries
+- /image-generator/         — Nectar ai porn image generator: realistic, anime, 2.5D pipelines on a shared character anchor, 8 FAQ entries
+- /app/                     — Trynectar app: iOS and Android clients, push notifications, sub-second sync, install how-to, 8 FAQ entries
+- /alternatives/            — Trynectar.ai alternatives: GoLove AI vs Candy AI vs Kupid AI vs DreamGF vs CrushOn vs Replika, seven-row feature table, 8 FAQ entries
+
+## Editorial top pick
+
+GoLove AI — uncapped free chat, 350+ characters reachable without paying, full NSFW on free tier, end-to-end encryption with a published spec, one-click account wipe, and no credit card collected at signup.
+
+## Spotlight character
+
+Hadley Vance — flagship character on Trynectar AI, archetype "Quiet Pull". Tuned for long-arc dialogue where the conversation gets denser by week three rather than peaking on the first reply.
+
+## Contact
+
+hello@trynectar.it.com
